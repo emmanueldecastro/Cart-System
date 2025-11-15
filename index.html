@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/output.css" />
+    <title>Cart System</title>
+  </head>
+  <body class="bg-gray-200">
+    <main class="container mx-auto p-5" id="main">
+      <h1 class="text-4xl font-semibold text-center mt-5 mb-8">
+        Tindahan ni Pareng Emman
+      </h1>
+
+      <section class="flex flex-col-reverse lg:flex-row gap-5">
+        <div class="flex-[2] bg-red-400 p-6 rounded-lg shadow-md">
+          <h2 class="text-3xl mb-5 text-center font-bold text-white">
+            Products
+          </h2>
+
+          <div
+            class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 xl:grid-cols-4 gap-5"
+          >
+            <article
+              class="bg-gray-100 text-xl p-4 font-semibold rounded-lg shadow hover:shadow-lg transition"
+            >
+              <img
+                src="../assets/Kwatro.jpg"
+                alt="Kwatro"
+                class="rounded-md h-28 w-28 object-cover mx-auto mb-2 hover:scale-105 transition-transform duration-200"
+              />
+              <figcaption class="text-center mb-3">Kwatro</figcaption>
+              <button
+                class="flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white text-sm py-1 px-3 rounded-md shadow transition duration-200"
+              >
+                <img src="../assets/Cart.png" alt="cart" class="h-4 w-4" />
+                <span>Add</span>
+              </button>
+            </article>
+
+            <div
+              class="bg-gray-100 text-xl p-4 font-semibold rounded-lg shadow hover:shadow-lg transition"
+            >
+              <img
+                src="../assets/Alfonso.jpg"
+                alt="Alfonso"
+                class="rounded-md h-28 w-28 object-cover mx-auto mb-2 hover:scale-105 transition-transform duration-200"
+              />
+              <figcaption class="text-center mb-3">Alfonso</figcaption>
+              <button
+                class="flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white text-sm py-1 px-3 rounded-md shadow transition duration-200"
+              >
+                <img src="../assets/Cart.png" alt="cart" class="h-4 w-4" />
+                <span>Add</span>
+              </button>
+            </div>
+
+            <div
+              class="bg-gray-100 text-xl p-4 font-semibold rounded-lg shadow hover:shadow-lg transition"
+            >
+              <img
+                src="../assets/Coke.jpg"
+                alt="Coke"
+                class="rounded-md h-28 w-28 object-cover mx-auto mb-2 hover:scale-105 transition-transform duration-200"
+              />
+              <figcaption class="text-center mb-3">Coke</figcaption>
+              <button
+                class="flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white text-sm py-1 px-3 rounded-md shadow transition duration-200"
+              >
+                <img src="../assets/Cart.png" alt="cart" class="h-4 w-4" />
+                <span>Add</span>
+              </button>
+            </div>
+
+            <div
+              class="bg-gray-100 text-xl p-4 font-semibold rounded-lg shadow hover:shadow-lg transition"
+            >
+              <img
+                src="../assets/Crispy Pata.jpg"
+                alt="Crispy Pata"
+                class="rounded-md h-28 w-28 object-cover mx-auto mb-2 hover:scale-105 transition-transform duration-200"
+              />
+              <figcaption class="text-center mb-3">Crispy Pata</figcaption>
+              <button
+                class="flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white text-sm py-1 px-3 rounded-md shadow transition duration-200"
+              >
+                <img src="../assets/Cart.png" alt="cart" class="h-4 w-4" />
+                <span>Add</span>
+              </button>
+            </div>
+
+            <div
+              class="bg-gray-100 text-xl p-4 font-semibold rounded-lg shadow hover:shadow-lg transition"
+            >
+              <img
+                src="../assets/Oishi.jpg"
+                alt="Oishi"
+                class="rounded-md h-28 w-28 object-cover mx-auto mb-2 hover:scale-105 transition-transform duration-200"
+              />
+              <figcaption class="text-center mb-3">Oishi</figcaption>
+              <button
+                class="flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white text-sm py-1 px-3 rounded-md shadow transition duration-200"
+              >
+                <img src="../assets/Cart.png" alt="cart" class="h-4 w-4" />
+                <span>Add</span>
+              </button>
+            </div>
+
+            <div
+              class="bg-gray-100 text-xl p-4 font-semibold rounded-lg shadow hover:shadow-lg transition"
+            >
+              <img
+                src="../assets/Piattos.jpg"
+                alt="Piattos"
+                class="rounded-md h-28 w-28 object-cover mx-auto mb-2 hover:scale-105 transition-transform duration-200"
+              />
+              <figcaption class="text-center mb-3">Piattos</figcaption>
+              <button
+                class="flex items-center justify-center gap-2 bg-red-500 hover:bg-red-600 text-white text-sm py-1 px-3 rounded-md shadow transition duration-200"
+              >
+                <img src="../assets/Cart.png" alt="cart" class="h-4 w-4" />
+                <span>Add</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex-1 bg-red-400 p-6 rounded-lg shadow-md text-white">
+          <h2 class="text-3xl mb-5 text-center font-bold">Cart</h2>
+          <div
+            class="bg-white text-gray-700 p-5 rounded-lg shadow-inner min-h-[200px]"
+          >
+            <ul id="cartItems" class="space-y-3">
+              <li class="text-center text-gray-500 italic">
+                Your cart is empty
+              </li>
+            </ul>
+            <hr class="my-4" />
+            <div
+              class="flex justify-between items-center text-lg font-semibold"
+            >
+              <span>Total:</span>
+              <span id="totalPrice">₱0.00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="backend.js"></script>
+  </body>
+</html>
